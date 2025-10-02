@@ -1,0 +1,14 @@
+Description: compatibility with man-db 2.12.1 odd and unilateral manwidth behavior change
+Forwarded: not-needed
+Author: Jérémy Lal <kapouer@melix.org>
+--- a/test/compare.js
++++ b/test/compare.js
+@@ -31,7 +31,7 @@
+ 		env: {
+ 			LC_ALL: "C.UTF-8",
+ 			MAN_KEEP_FORMATTING: '1',
+-			MANWIDTH: "80"
++			MANWIDTH: "79"
+ 		}
+ 	});
+ 	if (stderr) console.error(manPath, '\n', stderr);
